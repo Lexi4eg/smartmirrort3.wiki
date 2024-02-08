@@ -1,4 +1,4 @@
- # About smartMirrort3docs
+# About smartMirrort3docs
 
 This is the smartmirrort3 project documentation. It is a work in progress and will be updated as the project progresses.
 
@@ -46,9 +46,7 @@ The dashboard 1 is the default mode of the mirror. It displays the time, the wea
 
 ## Remote
 The remote is a mobile web application that can be used to control the mirror. It can be accessed under localhost:3000/remote. The remote can be used to switch between the different modes of the mirror. It also shows the current Temperature and Humidity of the current room it is in. It live updates the data with Kafka and the custom Websocket Server. 
-It also includes the possibility to change the mode in real time.
-
-There is also a data Graph, which shows the history of the temperature of the room.
+It also includes the possibility to change the mode in real time. There is also a data Graph, which shows the history of the temperature of the room.
 
 
 
